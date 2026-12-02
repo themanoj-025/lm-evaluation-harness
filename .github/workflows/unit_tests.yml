@@ -3,6 +3,9 @@
 # just comment out unwanted steps to turn off the test.
 name: Unit Tests
 
+permissions:
+  contents: read
+
 on:
   push:
     branches:
